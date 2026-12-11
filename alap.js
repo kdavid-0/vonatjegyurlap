@@ -8,6 +8,6 @@ function rendel(event){
     ar=ar*db
 
     document.getElementById("kiiras").innerHTML=`
-        <div>Név: ${document.getElementById("nev").value}</div>
+        <div>Megrendelő neve: ${document.getElementById("nev").value}</div>
         <div>Fizetendő összeg: ${ar} Ft</div>`
 }
